@@ -60,7 +60,7 @@ Pour itérer sur un workflow existant :
 1. Saisissez une invite détaillée pour le comportement que vous souhaitez ajouter à votre workflow. Incluez les intégrations et les actions que vous souhaitez utiliser.
 1. Cliquez sur la flèche vers le haut (**↑**) pour ajouter la fonctionnalité à votre workflow.
 
-<div class="alert alert-info">L'IA de Workflow Automation ne répond pas aux questions sur le produit. Si vous avez des questions ou des commentaires, envisagez de rejoindre le canal <strong>#workflows</strong> sur le <a href="https://datadoghq.slack.com/">Slack de la communauté Datadog</a></div>
+<div class="alert alert-info">L'IA de Workflow Automation ne répond pas aux questions sur le produit. Si vous avez des questions ou des commentaires, envisagez de rejoindre le canal <strong>#workflows</strong> sur le <a href="https://chat.datadoghq.com/">Slack de la communauté Datadog</a></div>
 
 ## Créer un workflow personnalisé
 
@@ -209,7 +209,7 @@ Pour effectuer des tâches à l'aide de l'API, consultez la [documentation de l'
 [7]: /fr/getting_started/tagging/
 [8]: /fr/glossary/#service
 [9]: /fr/account_management/teams/
-[10]: https://datadoghq.slack.com/
+[10]: https://chat.datadoghq.com/
 [11]: /fr/service_management/workflows/test_and_debug/#test-a-step
 [12]: /fr/service_management/workflows/variables/
 [13]: /fr/api/latest/workflow-automation/

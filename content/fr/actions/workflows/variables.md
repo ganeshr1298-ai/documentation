@@ -149,7 +149,7 @@ Pour éviter une erreur de type résultant d'une variable non définie, attribue
 
 [1]: https://app.datadoghq.com/workflow/action-catalog#/com.datadoghq.core/com.datadoghq.core.setVariable
 [2]: /fr/service_management/workflows/actions/flow_control#for-loop
-[3]: https://datadoghq.slack.com/
+[3]: https://chat.datadoghq.com/
 [4]: https://handlebarsjs.com/guide/expressions.html#expressions
 [5]: /fr/service_management/workflows/trigger
 [6]: /fr/service_management/app_builder/queries/#return-workflow-results-to-an-app

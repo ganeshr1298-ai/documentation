@@ -102,4 +102,4 @@ Para restringir el acceso a la aplicación, realiza los siguientes pasos en el l
 [3]: /es/service_management/workflows/
 [4]: /es/account_management/rbac/
 [5]: https://app.datadoghq.com/app-builder/
-[6]: https://datadoghq.slack.com/
+[6]: https://chat.datadoghq.com/

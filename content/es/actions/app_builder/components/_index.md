@@ -81,7 +81,7 @@ Muestra pares de propiedades y valores en formato JSON.
 ### Ejemplo
 
 Para ver este componente en contexto, consulta el plano de la aplicación [Explorador de métricas y Builder de monitores][2].
-{{% /collapse-content %}} 
+{{% /collapse-content %}}
 
 
 {{% collapse-content title="Valor de llamada" level="h3" %}}
@@ -197,7 +197,7 @@ Muestra pares de propiedades y valores en formato JSON.
 ### Ejemplo
 
 Para ver este componente en contexto, consulta el plano de la aplicación [Explorador de métricas y Builder de monitores][2].
-{{% /collapse-content %}} 
+{{% /collapse-content %}}
 
 
 
@@ -217,7 +217,7 @@ Muestra pares de propiedades y valores en formato JSON.
 ### Ejemplo
 
 Para ver este componente en contexto, consulta el plano de la aplicación [Explorador de métricas y Builder de monitores][2].
-{{% /collapse-content %}} 
+{{% /collapse-content %}}
 
 
 
@@ -287,7 +287,7 @@ Muestra pares de propiedades y valores en formato JSON.
 ### Ejemplo
 
 Para ver este componente en contexto, consulta el plano de la aplicación [Explorador de métricas y Builder de monitores][2].
-{{% /collapse-content %}} 
+{{% /collapse-content %}}
 
 
 {{% collapse-content title="Entrada de archivos" level="h3" %}}
@@ -527,7 +527,7 @@ Muestra pares de propiedades y valores en formato JSON.
 ### Ejemplo
 
 Para ver este componente en contexto, consulta el plano de la aplicación [Explorador de métricas y Builder de monitores][2].
-{{% /collapse-content %}} 
+{{% /collapse-content %}}
 
 
 
@@ -780,7 +780,7 @@ Muestra pares de propiedades y valores en formato JSON.
 ### Ejemplo
 
 Para ver este componente en contexto, consulta el plano de la aplicación [Explorador de métricas y Builder de monitores][2].
-{{% /collapse-content %}} 
+{{% /collapse-content %}}
 
 
 {{% collapse-content title="Pestaña" level="h3" %}}
@@ -906,7 +906,7 @@ Tipo
 
 ### Clasificación
 
-Selecciona la clasificación de la tabla por columna y dirección por defecto. 
+Selecciona la clasificación de la tabla por columna y dirección por defecto.
 Columna
 : La columna por la que se clasificará.<br>
 **Valor**: nombre de columna
@@ -1056,7 +1056,7 @@ Muestra las dependencias entre los datos de la tabla y los componentes de la apl
 ### Ejemplo
 
 Para ver este componente en contexto, consulta el plano de la aplicación [Explorador de métricas y Builder de monitores][2].
-{{% /collapse-content %}} 
+{{% /collapse-content %}}
 
 
 {{% collapse-content title="Área de texto" level="h3" %}}
@@ -1154,7 +1154,7 @@ Muestra pares de propiedades y valores en formato JSON.
 ### Ejemplo
 
 Para ver este componente en contexto, consulta el plano de la aplicación [Explorador de métricas y Builder de monitores][2].
-{{% /collapse-content %}} 
+{{% /collapse-content %}}
 
 
 ## Referencias adicionales
@@ -1168,7 +1168,7 @@ Para ver este componente en contexto, consulta el plano de la aplicación [Explo
 [2]: https://app.datadoghq.com/app-builder/apps/edit?activeTab=queries&showActionCatalog=false&template=datadog_metrics_and_monitors&viewMode=preview
 [3]: https://app.datadoghq.com/app-builder/apps/edit?activeTab=queries&showActionCatalog=false&template=ec2_instance_manager&viewMode=preview
 [4]: https://app.datadoghq.com/app-builder/apps/edit?activeTab=queries&showActionCatalog=false&template=ecs_task_manager&viewMode=preview
-[5]: https://datadoghq.slack.com/
+[5]: https://chat.datadoghq.com/
 [6]: /es/service_management/app_builder/components/tables/
 [7]: /es/service_management/app_builder/expressions
 [8]: https://www.markdownguide.org/basic-syntax/

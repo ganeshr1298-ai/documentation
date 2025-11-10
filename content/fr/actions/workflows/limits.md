@@ -66,4 +66,4 @@ Lorsqu'une organisation dépasse un seuil, les requêtes d'exécution en attente
 
 [1]: /fr/service_management/workflows/actions/flow_control/#for-loop
 [2]: /fr/service_management/workflows/trigger/#trigger-a-workflow-from-a-workflow
-[9]: https://datadoghq.slack.com/
+[9]: https://chat.datadoghq.com/

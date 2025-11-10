@@ -14,7 +14,7 @@ Una aplicación publicada se ejecuta utilizando la identidad de usuario de Datad
 
 En el modo de edición, una aplicación se ejecuta como el editor actual.
 
-### Utiliza una cuenta de servicio 
+### Utiliza una cuenta de servicio
 
 Una cuenta de servicio puede asociarse a una aplicación y actuar como la identidad de la aplicación cuando se ejecuta. Una cuenta de servicio puede:
 - resolver las conexiones definidas en las consultas de la aplicación en tiempo de ejecución
@@ -33,7 +33,7 @@ Para crear una cuenta de servicio para una aplicación, debes tener el rol de ad
 
 Cuando ejecutas una aplicación, el usuario de la cuenta de servicio resuelve las conexiones definidas en las consultas de la aplicación. Por lo tanto, el usuario de la cuenta de servicio necesita el permiso `connections_resolve`. El rol de administrador de Datadog y el rol estándar de Datadog incluyen el permiso `connections_resolve`.
 
-#### Ver los detalles de la cuenta de servicio 
+#### Ver los detalles de la cuenta de servicio
 
 1. Haz clic en el icono de engranaje (**Settings** [ajustes]).
 1. Selecciona en **Manage app identity** (Gestionar identidad de la aplicación).
@@ -138,7 +138,7 @@ Para restringir el acceso a la aplicación, realiza los siguientes pasos en el l
 [2]: /es/account_management/org_settings/service_accounts#permissions
 [3]: /es/account_management/rbac/?tab=datadogapplication#role-based-access-control
 [5]: https://app.datadoghq.com/app-builder/
-[6]: https://datadoghq.slack.com/
+[6]: https://chat.datadoghq.com/
 [7]: /es/account_management/audit_trail/#overview
 [8]: /es/actions/connections/
 [9]: /es/actions/workflows/

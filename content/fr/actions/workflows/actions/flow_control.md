@@ -27,9 +27,9 @@ Utilisez les [actions logiques][1] pour ajouter une logique de contrôle à votr
 
 ## If condition
 
-Vous pouvez créer une branche dans le chemin d'exécution de votre workflow en fonction de l'évaluation d'une ou plusieurs instructions que vous définissez. Dans la capture d'écran ci-dessous, une action **If condition** détermine l'étape suivante dans le workflow en fonction de si le code de statut d'une action de requête HTTP précédente renvoie `200`. 
+Vous pouvez créer une branche dans le chemin d'exécution de votre workflow en fonction de l'évaluation d'une ou plusieurs instructions que vous définissez. Dans la capture d'écran ci-dessous, une action **If condition** détermine l'étape suivante dans le workflow en fonction de si le code de statut d'une action de requête HTTP précédente renvoie `200`.
 
-{{< img src="service_management/workflows/if-condition.png" alt="Le canevas du workflow avec une action if condition sélectionnée et l'onglet de configuration ouvert. La section Statements est mise en évidence avec deux instructions spécifiant que le statut d'une requête précédente doit être 200." >}} 
+{{< img src="service_management/workflows/if-condition.png" alt="Le canevas du workflow avec une action if condition sélectionnée et l'onglet de configuration ouvert. La section Statements est mise en évidence avec deux instructions spécifiant que le statut d'une requête précédente doit être 200." >}}
 
 ## Switch statement
 
@@ -86,4 +86,4 @@ Lorsqu'une exécution se termine, le workflow passe en mode **Debug**. Sélectio
 <br>Vous avez des questions ou des commentaires ? Rejoignez le canal **#workflows** sur le [Slack de la communauté Datadog][2].
 
 [1]: https://app.datadoghq.com/workflow/action-catalog#logic//com.datadoghq.core.if
-[2]: https://datadoghq.slack.com/
+[2]: https://chat.datadoghq.com/

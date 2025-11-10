@@ -85,7 +85,7 @@ Pour exécuter le workflow, procédez comme suit :
 1. Si le workflow prend des paramètres d'entrée :
     1. Cliquez sur **Configure Inputs** à côté du nom et de l'ID du monitor.
         {{< img src="service_management/workflows/monitor-configure-inputs-arrow.png" alt="Un workflow attaché avec un lien Configure Inputs disponible" style="width:100%;" >}}
-    1. Saisissez les valeurs pour les paramètres d'entrée.<br>**Remarque** : les valeurs peuvent inclure des variables de modèle de message de monitor. Pour voir une liste des variables disponibles, cliquez sur **Use Message Template Variables** dans le coin supérieur droit de la section **Configure notifications & automations**. 
+    1. Saisissez les valeurs pour les paramètres d'entrée.<br>**Remarque** : les valeurs peuvent inclure des variables de modèle de message de monitor. Pour voir une liste des variables disponibles, cliquez sur **Use Message Template Variables** dans le coin supérieur droit de la section **Configure notifications & automations**.
     <br>Les paramètres se remplissent dans la mention dans le champ de message de notification.<br>Par exemple, si vous configurez un workflow nommé `@workflow-test-inputs` pour avoir les paramètres suivants :
         {{< img src="service_management/workflows/monitor-configure-inputs-modal.png" alt="Panneau Configure Inputs avec les valeurs définies comme suit : im_a_string sur 'abc', im_a_number sur 123, im_a_boolean basculé sur true, et i_have_a_default_value sur 'override this'" style="width:70%;" >}}
         la mention devient `@workflow-test-inputs(im_a_string="abc", im_a_number=123, im_a_boolean=true, i_have_a_default_value="override this")`.
@@ -188,13 +188,13 @@ Vous pouvez déclencher un workflow depuis GitHub en suivant les étapes suivant
    - Si votre workflow a déjà un ou plusieurs déclencheurs et que vous ajoutez GitHub comme déclencheur supplémentaire, cliquez sur l'icône **Add Trigger** (éclair) et sélectionnez **GitHub**.
 1. Accédez au référentiel GitHub que vous souhaitez utiliser pour déclencher votre workflow.
 1. Dans GitHub, cliquez sur **Settings**, cliquez sur **Webhooks**, puis cliquez sur **Add webhook**.
-1. Dans l'onglet **Configure** de votre workflow, copiez la **Payload URL**. Collez-la dans le champ **Payload URL** sur la page de création de webhook GitHub. 
+1. Dans l'onglet **Configure** de votre workflow, copiez la **Payload URL**. Collez-la dans le champ **Payload URL** sur la page de création de webhook GitHub.
 1. Dans GitHub, définissez le **Content type** de votre webhook sur `application/json`.
 1. Dans GitHub, créez un secret d'au moins 16 caractères, puis copiez ce secret dans le champ **Secret** de votre déclencheur de workflow.
 1. Dans GitHub, choisissez les événements que vous souhaitez qui déclenchent votre webhook, puis cliquez sur **Add webhook**.
 1. _Facultativement_, dans votre workflow, cliquez sur le **plus** (+) pour ajouter une **Rate Limit**.
 1. Cliquez sur **Save** sur votre workflow.
-1. Cliquez sur **Publish** pour publier le workflow. Un workflow doit être publié avant que vous puissiez le déclencher depuis GitHub. Les workflows publiés engendrent des coûts en fonction des exécutions de workflow. Pour obtenir plus d'informations, consultez la [page de la tarification de Datadog][11]. 
+1. Cliquez sur **Publish** pour publier le workflow. Un workflow doit être publié avant que vous puissiez le déclencher depuis GitHub. Les workflows publiés engendrent des coûts en fonction des exécutions de workflow. Pour obtenir plus d'informations, consultez la [page de la tarification de Datadog][11].
 
 ## Déclencheurs Slack
 
@@ -290,7 +290,7 @@ Après avoir déclenché un workflow, la page du workflow bascule vers le **Run 
 [4]: /fr/security/cloud_security_management/workflows
 [5]: /fr/service_management/workflows/build/#input-parameters
 [6]: https://app.datadoghq.com/incidents/settings#Rules
-[7]: https://datadoghq.slack.com/
+[7]: https://chat.datadoghq.com/
 [8]: /fr/account_management/api-app-keys/#api-keys
 [9]: /fr/account_management/api-app-keys/#application-keys
 [10]: /fr/account_management/api-app-keys/#scopes

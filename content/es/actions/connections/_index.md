@@ -143,7 +143,7 @@ Puedes añadir etiquetas identificadoras a las conexiones. Las reglas de etiquet
 
 ## Grupos de conexiones
 
-Puedes crear grupos de conexiones para que tus flujos de trabajo y tus aplicaciones puedan autenticarse en la cuenta o cuentas correctas en función de las entradas dadas. Las conexiones sólo pueden agruparse si comparten la misma integración (por ejemplo, no puedes agrupar conexiones de GCP y AWS en el mismo grupo). 
+Puedes crear grupos de conexiones para que tus flujos de trabajo y tus aplicaciones puedan autenticarse en la cuenta o cuentas correctas en función de las entradas dadas. Las conexiones sólo pueden agruparse si comparten la misma integración (por ejemplo, no puedes agrupar conexiones de GCP y AWS en el mismo grupo).
 
 Los miembros de un grupo de conexiones se definen mediante las _Etiquetas identificadoras_ de una conexión. Por ejemplo, puedes crear un grupo de conexión formado por cuentas de AWS que tengan la etiqueta `account_id`.
 
@@ -207,7 +207,7 @@ Para eliminar un grupo de conexión:
 [8]: /es/service_management/workflows/actions/
 [9]: https://app.datadoghq.com/workflow
 [10]: /es/actions/connections/http/
-[11]: https://datadoghq.slack.com/
+[11]: https://chat.datadoghq.com/
 [12]: /es/service_management/workflows/access/#restrict-access-on-a-specific-connection
 [13]: /es/getting_started/tagging/
 [14]: https://app.datadoghq.com/app-builder/

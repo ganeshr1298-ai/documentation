@@ -81,4 +81,4 @@ A continuación encontrarás algunos ejemplos de flujos de trabajo que puedes cr
 [1]: /es/actions/actions_catalog/
 [2]: /es/workflows/build/#build-a-workflow-from-a-blueprint
 [3]: https://app.datadoghq.com/dashboard/lists
-[4]: https://datadoghq.slack.com/
+[4]: https://chat.datadoghq.com/

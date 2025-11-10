@@ -126,9 +126,9 @@ JSON でアプリを編集するには、歯車 (**Settings**) アイコンを�
 組織間でアプリのレイアウトをコピーしたりバックアップしたりするには、歯車 (**Settings**) アイコンをクリックして **Switch to JSON** を選択します。アプリ全体の JSON コードが表示されます。この JSON コードをコピーして、テキスト エディタに保存します。開発の途中段階を保存して、必要に応じて戻ることもできます。
 
 アプリを別の組織にコピーするには:
-1. アプリを作成します。 
-1. 歯車 (**Settings**) アイコンをクリックし、**Switch to JSON** を選択します。 
-1. 既存の JSON を、先ほどコピーした JSON に置き換えます。 
+1. アプリを作成します。
+1. 歯車 (**Settings**) アイコンをクリックし、**Switch to JSON** を選択します。
+1. 既存の JSON を、先ほどコピーした JSON に置き換えます。
 
 設定メニューの **Switch to GUI** を選ぶと、GUI エディタに戻ります。
 
@@ -146,7 +146,7 @@ JSON でアプリを編集するには、歯車 (**Settings**) アイコンを�
 [5]: /ja/service_management/workflows/connections
 [6]: /ja/service_management/workflows
 [7]: https://app.datadoghq.com/app-builder/apps/edit?viewMode=edit&template=ecs_task_manager
-[8]: https://datadoghq.slack.com/
+[8]: https://chat.datadoghq.com/
 [9]: /ja/service_management/app_builder/components
 [10]: https://app.datadoghq.com/app-builder/action-catalog
 [11]: /ja/service_management/app_builder/events

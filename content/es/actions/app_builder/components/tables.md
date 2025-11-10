@@ -37,7 +37,7 @@ Para añadir una barra de búsqueda a tu tabla, **Appearance** (Apariencia) acti
 
 Un uso frecuente consiste en filtrar un componente de tabla utilizando el valor de un componente de entrada de texto.
 
-Por ejemplo, si quieres enumerar tus dashboards en una tabla que puedas filtrar utilizando un componente de entrada de texto, puedes hacer lo siguiente: 
+Por ejemplo, si quieres enumerar tus dashboards en una tabla que puedas filtrar utilizando un componente de entrada de texto, puedes hacer lo siguiente:
 
 1. Añadir una nueva consulta utilizando el botón **+**.
 1. Buscar "List dashboards" (Enumerar dashboards) y hacer clic en la acción **List Dashboards**. Debes asignar un nombre a tu consulta `listDashboards0`.
@@ -55,7 +55,7 @@ Puedes escribir texto en el componente de entrada de texto y las filas de la tab
 
 Otro uso frecuente consiste en filtrar una tabla utilizando un componente seleccionado.
 
-Por ejemplo, si quieres enumerar tus dashboards en una tabla que puedas filtrar utilizando un componente seleccionado, puedes hacer lo siguiente: 
+Por ejemplo, si quieres enumerar tus dashboards en una tabla que puedas filtrar utilizando un componente seleccionado, puedes hacer lo siguiente:
 
 1. Añadir una nueva consulta utilizando el botón **+**.
 1. Buscar "List dashboards" (Enumerar dashboards) y hacer clic en la acción **List Dashboards**. Debes asignar un nombre a tu consulta `listDashboards0`.
@@ -157,7 +157,7 @@ En la tabla, la columna **User** (Usuario) se rellena con un avatar y un nombre 
 
 <br>¿Tienes preguntas o comentarios? Únete al canal **#app-builder** en [Datadog Community Slack][0].
 
-[0]: https://datadoghq.slack.com/
+[0]: https://chat.datadoghq.com/
 [1]: https://app.datadoghq.com/app-builder/apps/edit?activeTab=queries&showActionCatalog=false&template=pagerduty_oncall_manager&viewMode=preview
 [2]: /es/service_management/app_builder/components/tables/#filtering-with-a-text-input
 [3]: https://app.datadoghq.com/app-builder/apps/edit?viewMode=edit&template=github-pr-summarizer

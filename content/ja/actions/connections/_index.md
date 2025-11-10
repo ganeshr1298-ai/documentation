@@ -44,7 +44,7 @@ title: 接続
 
 コネクションは次のようなユースケースをサポートします:
 - 必要なインテグレーションが組み込みの接続として提供されていない場合
-- カスタムアクションを認証したい場合 (例: HTTP アクションで独自のサービスを利用する) 
+- カスタムアクションを認証したい場合 (例: HTTP アクションで独自のサービスを利用する)
 - インテグレーションがサポートしていない権限 (AWS の書き込み権限など) が必要な場合
 - 特定のワークフローなどに対するアクセスを制限する、きめ細かなアクセス制御が必要な場合
 
@@ -64,8 +64,8 @@ title: 接続
 ### コネクションを作成する
 
 コネクションを作成するには、次の情報が必要です:
-- 何に接続するか (例: 製品名、URL) 
-- どのように認証するか (例: API キー、ユーザー名/パスワード、OAuth) 
+- 何に接続するか (例: 製品名、URL)
+- どのように認証するか (例: API キー、ユーザー名/パスワード、OAuth)
 
 コネクションを作成する手順:
 1. [Workflow Automation ページ][2]または [App Builder ページ][14]で **Connections** タブをクリックし、コネクションの一覧を開きます。
@@ -184,8 +184,8 @@ title: 接続
 
 コネクショングループの編集権限があれば、以下の属性を更新できます:
 - グループ名
-- 識別子タグ (空にすることはできませんが、完全に置き換えることは可能です) 
-- コネクション (グループが空になることも可能です) 
+- 識別子タグ (空にすることはできませんが、完全に置き換えることは可能です)
+- コネクション (グループが空になることも可能です)
 
 ### コネクショングループを削除する
 
@@ -194,7 +194,7 @@ title: 接続
 1. 削除したいグループにカーソルを合わせ、**delete (trash can)** アイコンをクリックします。
 1. **Delete** をクリックします。
 
-<div class="alert alert-danger"><strong>注</strong>: コネクショングループを削除すると、そのグループを使用しているワークフローに影響します。</div> 
+<div class="alert alert-danger"><strong>注</strong>: コネクショングループを削除すると、そのグループを使用しているワークフローに影響します。</div>
 
 ## 参考資料
 
@@ -209,7 +209,7 @@ title: 接続
 [8]: /ja/service_management/workflows/actions/
 [9]: https://app.datadoghq.com/workflow
 [10]: /ja/actions/connections/http/
-[11]: https://datadoghq.slack.com/
+[11]: https://chat.datadoghq.com/
 [12]: /ja/service_management/workflows/access/#restrict-access-on-a-specific-connection
 [13]: /ja/getting_started/tagging/
 [14]: https://app.datadoghq.com/app-builder/

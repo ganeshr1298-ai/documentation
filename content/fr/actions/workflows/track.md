@@ -113,7 +113,7 @@ Pour suivre la facturation de vos exécutions de workflow, effectuez les étapes
 <br>Vous avez des questions ou des commentaires ? Rejoignez le canal **#workflows** sur le [Slack de la communauté Datadog][1].
 
 
-[1]: https://datadoghq.slack.com/
+[1]: https://chat.datadoghq.com/
 [2]: https://app.datadoghq.com/dashboard/lists
 [3]: /fr/service_management/workflows/build/#workflow-notifications
 [4]: https://app.datadoghq.com/monitors/create

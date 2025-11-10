@@ -88,7 +88,7 @@ Para ejecutar el flujo de trabajo:
 
 Cada vez que se alcanza el umbral del monitor, el monitor desencadena una ejecución del proceso.
 
-### Prueba de un activador de monitor 
+### Prueba de un activador de monitor
 
 Consulta la página de test y depuración para obtener información sobre [cómo hacer un test de un activador del monitor][12].
 
@@ -283,7 +283,7 @@ Después de activar un proceso, la página del proceso cambia al **Run History**
 [4]: /es/security/cloud_security_management/workflows
 [5]: /es/service_management/workflows/build/#input-parameters
 [6]: https://app.datadoghq.com/incidents/settings#Rules
-[7]: https://datadoghq.slack.com/
+[7]: https://chat.datadoghq.com/
 [8]: /es/account_management/api-app-keys/#api-keys
 [9]: /es/account_management/api-app-keys/#application-keys
 [10]: /es/account_management/api-app-keys/#scopes

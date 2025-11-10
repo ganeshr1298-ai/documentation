@@ -71,7 +71,7 @@ Para borrar o duplicar un componente, selecciónalo y haz clic en los tres punto
 
 Para ver una lista de los componentes de interfaz de usuario disponibles y sus propiedades, consulta [Componentes][9].
 
-Los componentes de la interfaz de usuario pueden desencadenar reacciones en un [evento][11]. 
+Los componentes de la interfaz de usuario pueden desencadenar reacciones en un [evento][11].
 
 Las [consultas][12] rellenan tu aplicación con datos procedentes de las API de Datadog o con integraciones compatibles. Toman entradas de otras consultas u otros componentes de interfaz de usuario y devuelven resultados para su uso en otras consultas o en otros componentes de interfaz de usuario.
 
@@ -127,9 +127,9 @@ Para editar una aplicación con JSON, haz clic en el icono del engranaje **Setti
 Para copiar el diseño de una aplicación de una organización a otra o hacer una copia de seguridad, haz clic en el icono de engranaje (**Settings** [Configuración]) y selecciona **Switch to JSON** (Cambiar a JSON). Aparecerá el código JSON de toda la aplicación. Copia este código JSON y guárdalo en un editor de texto. Puedes guardar estados intermedios de tu aplicación durante el proceso de desarrollo y volver a ellos si es necesario.
 
 Para copiar la aplicación en otra organización:
-1. Crea una aplicación. 
-1. Haz clic en el icono de engranaje (**Settings** [Configuración]) y selecciona **Switch to JSON** (Cambiar a JSON). 
-1. Remplaza el código JSON existente por el que copiaste antes. 
+1. Crea una aplicación.
+1. Haz clic en el icono de engranaje (**Settings** [Configuración]) y selecciona **Switch to JSON** (Cambiar a JSON).
+1. Remplaza el código JSON existente por el que copiaste antes.
 
 La opción **Switch to GUI** (Cambiar a la interfaz gráfica de usuario) del menú de configuración te lleva devuelta al editor de la interfaz gráfica de usuario.
 
@@ -147,7 +147,7 @@ La opción **Switch to GUI** (Cambiar a la interfaz gráfica de usuario) del men
 [5]: /es/service_management/workflows/connections
 [6]: /es/service_management/workflows
 [7]: https://app.datadoghq.com/app-builder/apps/edit?viewMode=edit&template=ecs_task_manager
-[8]: https://datadoghq.slack.com/
+[8]: https://chat.datadoghq.com/
 [9]: /es/service_management/app_builder/components
 [10]: https://app.datadoghq.com/app-builder/action-catalog
 [11]: /es/service_management/app_builder/events

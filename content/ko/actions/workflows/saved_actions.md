@@ -66,4 +66,4 @@ _저장된 작업_ 기능으로 작업과 해당 파라미터를 저장 및 재�
 
 [1]: https://app.datadoghq.com/workflow/action-catalog
 [2]: https://app.datadoghq.com/workflow/
-[3]: https://datadoghq.slack.com/
+[3]: https://chat.datadoghq.com/

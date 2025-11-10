@@ -67,4 +67,4 @@ L'historique d'exécution initial d'un workflow fournit un panneau avec la liste
 <br>Vous avez des questions ou des commentaires ? Rejoignez le canal **#workflows** sur le [Slack de la communauté Datadog][10].
 
 [6]: #test-expressions-and-functions
-[10]: https://datadoghq.slack.com/
+[10]: https://chat.datadoghq.com/

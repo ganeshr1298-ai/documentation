@@ -30,7 +30,7 @@ Algunas herramientas controlan el acceso y la autenticación de los flujos de tr
 
 Un flujo de trabajo puede ejecutarse utilizando la identidad del propietario del flujo de trabajo o una cuenta de servicio asociada al flujo de trabajo. Por defecto, un flujo de trabajo utiliza la identidad de usuario Datadog de su autor.
 
-### Utiliza una cuenta de servicio 
+### Utiliza una cuenta de servicio
 
 Una cuenta de servicio puede asociarse a un flujo de trabajo y actuar como la identidad del flujo de trabajo cuando se ejecuta. Una cuenta de servicio puede:
 - resolver las conexiones definidas en las acciones del flujo de trabajo en tiempo de ejecución
@@ -51,7 +51,7 @@ Puedes crear dinámicamente una cuenta de servicio para tu flujo de trabajo cuan
 
 Cuando se ejecuta un flujo de trabajo, el usuario de la cuenta de servicio resuelve las conexiones definidas en las acciones del flujo de trabajo. Por lo tanto, el usuario de la cuenta de servicio necesita el permiso `connections_resolve`. El rol de administrador Datadog y el rol estándar Datadog incluyen el permiso `connections_resolve`.
 
-#### Ver los detalles de la cuenta de servicio 
+#### Ver los detalles de la cuenta de servicio
 
 1. Haz clic en el icono de engranaje (**Settings** [ajustes]).
 1. Selecciona **Manage workflow identity** (Gestionar identidad del proceso).
@@ -154,4 +154,4 @@ Puedes restringir el acceso a un flujo de trabajo específico desde la página d
 [6]: /es/service_management/workflows/connections/
 [7]: /es/account_management/rbac/permissions/#workflow-automation
 [8]: https://app.datadoghq.com/workflow
-[9]: https://datadoghq.slack.com/
+[9]: https://chat.datadoghq.com/

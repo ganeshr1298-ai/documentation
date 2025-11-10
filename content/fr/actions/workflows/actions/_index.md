@@ -42,4 +42,4 @@ Si votre cas d'utilisation n'est pas couvert par une intégration ou une action 
 <br>Vous avez des questions ou des commentaires ? Rejoignez le canal **#workflows** sur le [Slack de la communauté Datadog][2].
 
 [1]: https://forms.gle/JzPazvxXox7fvA2R8
-[2]: https://datadoghq.slack.com/
+[2]: https://chat.datadoghq.com/

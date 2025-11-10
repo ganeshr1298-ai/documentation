@@ -69,4 +69,4 @@ Si vous n'avez pas créé l'action, vous ne pouvez pas la modifier directement. 
 
 [1]: https://app.datadoghq.com/workflow/action-catalog
 [2]: https://app.datadoghq.com/workflow/
-[3]: https://datadoghq.slack.com/
+[3]: https://chat.datadoghq.com/

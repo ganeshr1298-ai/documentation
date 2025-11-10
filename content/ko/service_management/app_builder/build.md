@@ -126,7 +126,7 @@ JSON으로 앱을 편집하려면, 톱니바퀴(**Settings**) 아이콘을 클�
 조직 간에 앱 레이아웃을 복사하거나 백업하려면, 톱니바퀴(**Settings**) 아이콘을 클릭하고 **Switch to JSON**을 선택합니다. 이렇게 하면 전체 앱의 JSON 코드가 표시됩니다. 이 JSON 코드를 복사하여 텍스트 편집기에 저장합니다. 개발 중에 앱의 중간 상태를 저장했다가 필요 시 해당 상태로 돌아갈 수 있습니다.
 
 앱을 다른 조직에 복사하는 방법:
-1. 앱을 만듭니다. 
+1. 앱을 만듭니다.
 1. 톱니바퀴(**Settings**) 아이콘을 클릭하고 **Switch to JSON**을 선택합니다.
 1. 기존 JSON을 이전에 복사한 JSON으로 변경합니다.
 
@@ -146,7 +146,7 @@ JSON으로 앱을 편집하려면, 톱니바퀴(**Settings**) 아이콘을 클�
 [5]: /ko/service_management/workflows/connections
 [6]: /ko/service_management/workflows
 [7]: https://app.datadoghq.com/app-builder/apps/edit?viewMode=edit&template=ecs_task_manager
-[8]: https://datadoghq.slack.com/
+[8]: https://chat.datadoghq.com/
 [9]: /ko/service_management/app_builder/components
 [10]: https://app.datadoghq.com/app-builder/action-catalog
 [11]: /ko/service_management/app_builder/events

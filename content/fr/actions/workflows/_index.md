@@ -83,4 +83,4 @@ Voici quelques exemples de workflows que vous pouvez créer :
 [1]: /fr/actions/actions_catalog/
 [2]: /fr/workflows/build/#build-a-workflow-from-a-blueprint
 [3]: https://app.datadoghq.com/dashboard/lists
-[4]: https://datadoghq.slack.com/
+[4]: https://chat.datadoghq.com/

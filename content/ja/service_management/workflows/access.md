@@ -49,7 +49,7 @@ title: アクセス・認証
 1. **Create a service account** をクリックします。
 1. サービスアカウントのユーザーのロールを選択します。
 1. サービスアカウントを保存するには、**Create** をクリックします。
-1. ワークフローを保存して、変更を適用します。 
+1. ワークフローを保存して、変更を適用します。
 
 ワークフローを実行する際、ワークフローアクションで定義された接続をサービスアカウントユーザーが解決します。そのため、サービスアカウントユーザーは `connections_resolve` 権限を必要とします。Datadog Admin Role と Datadog Standard Role は、`connections_resolve` 権限を含んでいます。
 
@@ -155,4 +155,4 @@ Editor
 [6]: /ja/service_management/workflows/connections/
 [7]: /ja/account_management/rbac/permissions/#workflow-automation
 [8]: https://app.datadoghq.com/workflow
-[9]: https://datadoghq.slack.com/
+[9]: https://chat.datadoghq.com/

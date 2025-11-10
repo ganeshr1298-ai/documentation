@@ -101,6 +101,6 @@ Consulta la página de test y depuración para saber cómo [probar un paso del f
 <br>¿Tienes preguntas o comentarios? Únete al canal **#workflows** en [Datadog Community Slack][2].
 
 [1]: https://lodash.com/
-[2]: https://datadoghq.slack.com/
+[2]: https://chat.datadoghq.com/
 [3]: /es/service_management/workflows/test_and_debug/#test-a-step
 [4]: /es/service_management/workflows/actions/set_variables

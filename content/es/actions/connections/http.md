@@ -35,7 +35,7 @@ Especifica el método de solicitud y cualquier [autenticación][7] necesaria. Le
 
 Si necesitas autenticar tu solicitud, utiliza **Conexión** de la acción para configurar el método de autenticación. Puedes seleccionar una conexión preconfigurada en el menú desplegable o crear una nueva conexión.
 
-### Crear una conexión AWS 
+### Crear una conexión AWS
 
 1. En la sección **Conexión**, haz clic en el icono más (**+**).
 2. Selecciona **AWS**.
@@ -185,7 +185,7 @@ Para configurar una solicitud HTTP privada:
 [1]: https://docs.datadoghq.com/es/api/latest/ip-ranges/#list-ip-ranges
 [2]: /es/service_management/workflows/access/
 [3]: https://learn.microsoft.com/en-us/azure/active-directory/develop/scopes-oidc#the-default-scope
-[4]: https://datadoghq.slack.com/
+[4]: https://chat.datadoghq.com/
 [5]: /es/actions/private_actions
 [6]: /es/actions/private_actions/private_action_credentials/?tab=httpsaction#credential-files
 [7]: /es/service_management/app_builder/auth/

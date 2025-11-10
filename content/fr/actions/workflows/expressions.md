@@ -103,6 +103,6 @@ Consultez la page de test et de débogage pour apprendre comment [tester une ét
 <br>Vous avez des questions ou des commentaires ? Rejoignez le canal **#workflows** sur le [Slack de la communauté Datadog][2].
 
 [1]: https://lodash.com/
-[2]: https://datadoghq.slack.com/
+[2]: https://chat.datadoghq.com/
 [3]: /fr/service_management/workflows/test_and_debug/#test-a-step
 [4]: /fr/service_management/workflows/actions/set_variables

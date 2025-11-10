@@ -188,7 +188,7 @@ API를 사용하여 작업하려면 [워크플로 자동화 API 설명서][13]�
 [7]: /ko/getting_started/tagging/
 [8]: /ko/glossary/#service
 [9]: /ko/account_management/teams/
-[10]: https://datadoghq.slack.com/
+[10]: https://chat.datadoghq.com/
 [11]: /ko/service_management/workflows/test_and_debug/#test-a-step
 [12]: /ko/service_management/workflows/variables/
 [13]: /ko/api/latest/workflow-automation/
