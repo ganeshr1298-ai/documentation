@@ -988,6 +988,34 @@
       "description": "Update a log-based metric with include_percentiles field returns \"OK\" response"
     }
   ],
+  "CreateRestrictionQuery": [
+    {
+      "group": "logs_restriction_queries",
+      "suffix": "",
+      "description": "Create a restriction query returns \"OK\" response"
+    }
+  ],
+  "AddRoleToRestrictionQuery": [
+    {
+      "group": "logs_restriction_queries",
+      "suffix": "_3894482781",
+      "description": "Grant role to a restriction query returns \"No Content\" response"
+    }
+  ],
+  "RemoveRoleFromRestrictionQuery": [
+    {
+      "group": "logs_restriction_queries",
+      "suffix": "_950671518",
+      "description": "Revoke role from a restriction query returns \"No Content\" response"
+    }
+  ],
+  "UpdateRestrictionQuery": [
+    {
+      "group": "logs_restriction_queries",
+      "suffix": "",
+      "description": "Update a restriction query returns \"OK\" response"
+    }
+  ],
   "CreateBulkTagsMetricsConfiguration": [
     {
       "group": "metrics",

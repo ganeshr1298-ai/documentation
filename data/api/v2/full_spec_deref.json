@@ -288010,45 +288010,6 @@
         },
         "type": "object"
       },
-      "RestrictionQueryRelationships": {
-        "description": "Relationships of the restriction query object.",
-        "properties": {
-          "roles": {
-            "description": "Relationship to roles.",
-            "properties": {
-              "data": {
-                "description": "An array containing type and the unique identifier of a role.",
-                "items": {
-                  "description": "Relationship to role object.",
-                  "properties": {
-                    "id": {
-                      "description": "The unique identifier of the role.",
-                      "example": "3653d3c6-0c75-11ea-ad28-fb5701eabc7d",
-                      "type": "string"
-                    },
-                    "type": {
-                      "default": "roles",
-                      "description": "Roles type.",
-                      "enum": [
-                        "roles"
-                      ],
-                      "example": "roles",
-                      "type": "string",
-                      "x-enum-varnames": [
-                        "ROLES"
-                      ]
-                    }
-                  },
-                  "type": "object"
-                },
-                "type": "array"
-              }
-            },
-            "type": "object"
-          }
-        },
-        "type": "object"
-      },
       "RestrictionQueryResponseIncludedItem": {
         "description": "An object related to a restriction query.",
         "discriminator": {
@@ -288277,7 +288238,7 @@
             "type": "string"
           },
           "relationships": {
-            "description": "Relationships of the restriction query object.",
+            "description": "Relationships of the user object.",
             "properties": {
               "roles": {
                 "description": "Relationship to roles.",
@@ -288367,7 +288328,7 @@
                 "type": "string"
               },
               "relationships": {
-                "description": "Relationships of the restriction query object.",
+                "description": "Relationships of the user object.",
                 "properties": {
                   "roles": {
                     "description": "Relationship to roles.",
@@ -562253,7 +562214,7 @@
                           "type": "string"
                         },
                         "relationships": {
-                          "description": "Relationships of the restriction query object.",
+                          "description": "Relationships of the user object.",
                           "properties": {
                             "roles": {
                               "description": "Relationship to roles.",
